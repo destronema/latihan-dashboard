@@ -3,10 +3,10 @@ import pandas as pd
 import plotly.express as px
 
 # Pengaturan halaman
-st.set_page_config(page_title="Dashboard Pajak - Qadri", layout="wide")
+st.set_page_config(page_title="Dashboard Pajak - Latihan", layout="wide")
 
 # Judul Utama
-st.title("📊 Dashboard Penerimaan Pajak - Qadri")
+st.title("📊 Dashboard Penerimaan Pajak - Latihan")
 st.markdown("---")
 
 # Membaca Data Excel
